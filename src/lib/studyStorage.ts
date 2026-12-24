@@ -3,7 +3,6 @@ import type { DayTotal, StudyEntry, SubjectTotal } from '../types/study';
 export const STORAGE_KEY_ENTRIES = 'folio_study_entries_v1';
 export const STORAGE_KEY_GOAL = 'folio_daily_goal_v1';
 export const DEFAULT_DAILY_GOAL = 3.0;
-export const BASELINE_BEST_STREAK = 14;
 export const DEFAULT_SUBJECT_SUGGESTIONS = [
   'Algorithms',
   'System Design',

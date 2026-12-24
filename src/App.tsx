@@ -6,7 +6,6 @@ import { RecentEntries } from './components/RecentEntries';
 import { SummaryStrip } from './components/SummaryStrip';
 import { WeeklyAnalytics } from './components/WeeklyAnalytics';
 import {
-  BASELINE_BEST_STREAK,
   DEFAULT_SUBJECT_SUGGESTIONS,
   computeCurrentStreak,
   computeLongestStreak,
@@ -95,7 +94,7 @@ export default function App() {
 
     const currentStreak = computeCurrentStreak(entries, todayIso);
     const longestStreak = computeLongestStreak(entries);
-    const bestStreak = Math.max(BASELINE_BEST_STREAK, longestStreak, currentStreak);
+    const bestStreak = Math.max(longestStreak, currentStreak);
 
     const dayTotals = computeWeeklyDayTotals(entries, todayIso, dailyGoal);
     const subjectTotals = computeSubjectBreakdown(entries, todayIso);
